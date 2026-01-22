@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Browse through</title>
+        <link rel="stylesheet" href="styles.css">
+       
+    </head>
+    <body>
+    <style>
+
+        @import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
+
+        body {
+        background-image: url(bg.jpg);
+        margin: 20px;
+        font-size: 25px;
+        align-items: center;
+        font-family: 'Indie Flower', cursive;     
+        }
+
+        p {
+        display: flex;
+        justify-content: center;  
+        align-items: top;
+        font: 'Indie Flowers', cursive;   
+        height: 100vh;          
+        font-size: 40px;
+        }
+
+        .flex {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        min-height: 400px;
+        padding: 20px;
+        position: relative;
+        }
+
+          .flex img {
+        max-width: 100%; 
+        min-width: none; 
+        max-height: 300px;
+        cursor: grab;
+        position: relative; 
+    }
+
+    .flex img:active {
+        cursor: grabbing;
+    }
+
+        .draggable {
+        cursor:grab;
+        }
+    </style>
+
+    <div class="flex">
+            <img class="image draggable" src="one.png" alt="one">
+            <img class="image draggable" src="2.jpg" alt="two">
+            <img class="image draggable" src="3.jpg" alt="three">
+            <img class="image draggable" src="4.PNG" alt="four">
+            <img class="image draggable" src="5.jpg" alt="five">
+            <img class="image draggable" src="6.PNG" alt="six">
+            <img class="image draggable" src="7.png" alt="seven">
+            <img class="image draggable" src="8.png" alt="eight">
+            <img class="image draggable" src="9.jpg" alt="nine">
+            <img class="image draggable" src="10.png" alt="ten">
+            <img class="image draggable" src="11.jpg" alt="eleven">
+            <img class="image draggable" src="12.png" alt="tweleve">
+
+        </div>
+    
+
+    <script src="scripts.js"></script>
+
+    <p>This project treats the website like a digital archive. Viewers can speak into the computer, and their words are saved on the page as text. Like a physical archive, it stores information, but with a single click, anything unnecessary can be erased. It asks: what counts as important information, and what can be discarded?</p>
+
+
+
+</body>
+</html>
